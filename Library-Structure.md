@@ -23,20 +23,30 @@
 ## How is the library organized?
 
 email_report/
+
 -- setup.py
+
 -- README.md
+
 -- email_report.py
 
 -- templates/
+
 -- -- green_theme.html
+
 -- -- red_theme.html
+
 -- -- red_stripes.html
 
 -- docs/
+
 -- -- examples.py
+
 -- -- example_html.py
 
+
 -- tests/
+
 -- -- test_email_report.py
 
 
